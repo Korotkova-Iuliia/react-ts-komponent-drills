@@ -3,6 +3,7 @@ import { ProductCard } from '../ProductCard/ProductCard.tsx';
 import { Panel } from '../Panel/Panel.tsx';
 import { BookItem } from '../BookItem/BookItem.tsx';
 import { LoanSummary } from '../LoanSummary/LoanSummary.tsx';
+import { OverdueNotice } from '../OverdueNotice/OverdueNotice.tsx';
 
 export function App() {
   return (
@@ -34,7 +35,10 @@ export function App() {
       <BookItem title="City of Rain" copies={0} />
 
       <h2>Loan Calculator</h2>
-      <LoanSummary bookCount={4} daysLeft={14} />
+      <LoanSummary name="Anna" bookCount={4} daysLeft={14} />
+      <OverdueNotice overdueCount={2} />
+      <LoanSummary name="John" bookCount={1} daysLeft={0} />
+      <OverdueNotice overdueCount={0} />
     </>
   );
 }
