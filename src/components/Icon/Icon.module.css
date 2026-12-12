@@ -1,0 +1,34 @@
+/* src/components/App/App.module.css */
+
+.badges {
+  display: flex;
+  gap: 12px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+
+.done {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.failed {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.inProgress {
+  background-color: #eeeeee;
+  color: #616161;
+}
+.booking {
+  background-color: #eeeeee;
+  color: #0d169b;
+}

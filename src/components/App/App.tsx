@@ -5,6 +5,10 @@ import { BookItem } from '../BookItem/BookItem.tsx';
 import { LoanSummary } from '../LoanSummary/LoanSummary.tsx';
 import { OverdueNotice } from '../OverdueNotice/OverdueNotice.tsx';
 import { Tag } from '../Tag/Tag.tsx';
+import { Icon } from '../Icon/Icon.tsx';
+import { CloseButton } from '../Button/Button.tsx';
+import { AddToCardButton } from '../Button/Button.tsx';
+import { HandleClickButton } from '../Button/Button.tsx';
 
 export function App() {
   return (
@@ -50,6 +54,14 @@ export function App() {
       <>
         <Tag name="Music" isActive={true} />
         <Tag name="Sports" isActive={false} />
+      </>
+      <>
+        <Icon />
+      </>
+      <>
+        <CloseButton />
+        <AddToCardButton />
+        <HandleClickButton />
       </>
     </>
   );
