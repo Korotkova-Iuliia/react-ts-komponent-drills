@@ -9,6 +9,7 @@ import { Icon } from '../Icon/Icon.tsx';
 import { CloseButton } from '../Button/Button.tsx';
 import { AddToCardButton } from '../Button/Button.tsx';
 import { HandleClickButton } from '../Button/Button.tsx';
+import { VolumeControl } from '../VolumeControl/VolumeControl.tsx';
 
 export function App() {
   return (
@@ -62,6 +63,10 @@ export function App() {
         <CloseButton />
         <AddToCardButton />
         <HandleClickButton />
+      </>
+      <>
+        <VolumeControl label="Music" />
+        <VolumeControl label="Voice" />
       </>
     </>
   );
