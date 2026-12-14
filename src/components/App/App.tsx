@@ -14,6 +14,8 @@ import { HandleClickButton } from '../Button/Button.tsx';
 import { VolumeControl } from '../VolumeControl/VolumeControl.tsx';
 import { CategoryFilter } from '../CategoryFilter/CategoryFilter';
 import { ProductList } from '../ProductList/ProductList';
+import { Address } from '../Address/Address.tsx';
+import { Tickets } from '../Tickets/Tickets.tsx';
 import type { FilterCategory, Product } from '../../types/product';
 
 const products: Product[] = [
@@ -34,11 +36,13 @@ export function App() {
       : products.filter((product) => product.category === selectedCategory);
   return (
     <>
+      <CategoryFilter
+        selectedCategory={selectedCategory}
+        onSelect={setSelectedCategory}
+      />
+      <Tickets />
+      <Address />
       <>
-        <CategoryFilter
-          selectedCategory={selectedCategory}
-          onSelect={setSelectedCategory}
-        />
         <ProductList products={visibleProducts} />
       </>
       <>
