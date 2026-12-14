@@ -1,4 +1,4 @@
-import type { FilterCategory } from '../../types/product';
+import type { FilterCategory } from '@/types/product';
 
 type CategoryFilterProps = {
   selectedCategory: FilterCategory;

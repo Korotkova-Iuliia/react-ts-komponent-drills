@@ -1,22 +1,22 @@
 import './App.css';
 import { useState } from 'react';
 
-import { ProductCard } from '../ProductCard/ProductCard.tsx';
-import { Panel } from '../Panel/Panel.tsx';
-import { BookItem } from '../BookItem/BookItem.tsx';
-import { LoanSummary } from '../LoanSummary/LoanSummary.tsx';
-import { OverdueNotice } from '../OverdueNotice/OverdueNotice.tsx';
-import { Tag } from '../Tag/Tag.tsx';
-import { Icon } from '../Icon/Icon.tsx';
-import { CloseButton } from '../Button/Button.tsx';
-import { AddToCardButton } from '../Button/Button.tsx';
-import { HandleClickButton } from '../Button/Button.tsx';
-import { VolumeControl } from '../VolumeControl/VolumeControl.tsx';
-import { CategoryFilter } from '../CategoryFilter/CategoryFilter';
-import { ProductList } from '../ProductList/ProductList';
-import { Address } from '../Address/Address.tsx';
-import { Tickets } from '../Tickets/Tickets.tsx';
-import type { FilterCategory, Product } from '../../types/product';
+import { ProductCard } from '@/components/ProductCard/ProductCard.tsx';
+import { Panel } from '@/components/Panel/Panel.tsx';
+import { BookItem } from '@/components/BookItem/BookItem.tsx';
+import { LoanSummary } from '@/components/LoanSummary/LoanSummary.tsx';
+import { OverdueNotice } from '@/components/OverdueNotice/OverdueNotice.tsx';
+import { Tag } from '@/components/Tag/Tag.tsx';
+import { Icon } from '@/components/Icon/Icon.tsx';
+import { CloseButton } from '@/components/Button/Button.tsx';
+import { AddToCardButton } from '@/components/Button/Button.tsx';
+import { HandleClickButton } from '@/components/Button/Button.tsx';
+import { VolumeControl } from '@/components/VolumeControl/VolumeControl.tsx';
+import { CategoryFilter } from '@/components/CategoryFilter/CategoryFilter';
+import { ProductList } from '@/components/ProductList/ProductList';
+import { Address } from '@/components/Address/Address.tsx';
+import { Tickets } from '@/components/Tickets/Tickets.tsx';
+import type { FilterCategory, Product } from '@/types/product.ts';
 
 const products: Product[] = [
   { id: 'p1', name: 'Tacos With Lime', category: 'Tacos' },
