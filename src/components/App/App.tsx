@@ -1,4 +1,6 @@
 import './App.css';
+import { useState } from 'react';
+
 import { ProductCard } from '../ProductCard/ProductCard.tsx';
 import { Panel } from '../Panel/Panel.tsx';
 import { BookItem } from '../BookItem/BookItem.tsx';
@@ -10,10 +12,35 @@ import { CloseButton } from '../Button/Button.tsx';
 import { AddToCardButton } from '../Button/Button.tsx';
 import { HandleClickButton } from '../Button/Button.tsx';
 import { VolumeControl } from '../VolumeControl/VolumeControl.tsx';
+import { CategoryFilter } from '../CategoryFilter/CategoryFilter';
+import { ProductList } from '../ProductList/ProductList';
+import type { FilterCategory, Product } from '../../types/product';
+
+const products: Product[] = [
+  { id: 'p1', name: 'Tacos With Lime', category: 'Tacos' },
+  { id: 'p2', name: 'Fish Tacos', category: 'Tacos' },
+  { id: 'p3', name: 'Chicken Tacos', category: 'Tacos' },
+  { id: 'p4', name: 'Fries and Burger', category: 'Burgers' },
+  { id: 'p5', name: 'Cheeseburger', category: 'Burgers' },
+];
 
 export function App() {
+  const [selectedCategory, setSelectedCategory] =
+    useState<FilterCategory>('All');
+
+  const visibleProducts =
+    selectedCategory === 'All'
+      ? products
+      : products.filter((product) => product.category === selectedCategory);
   return (
     <>
+      <>
+        <CategoryFilter
+          selectedCategory={selectedCategory}
+          onSelect={setSelectedCategory}
+        />
+        <ProductList products={visibleProducts} />
+      </>
       <>
         <h1>Best selling</h1>
         <ProductCard
